@@ -1,0 +1,16 @@
+# Original photos (keep them local, they're embedded in HTML)
+photos/
+*.jpg
+*.png
+
+# Build scripts
+build_final.py
+convert_photos.py
+server.py
+
+# Temporary/base64 intermediate
+photos_base64.json
+
+# OS files
+.DS_Store
+Thumbs.db
